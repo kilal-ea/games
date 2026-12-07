@@ -1,0 +1,6 @@
+{
+  "name": "Medieval Blood Arena",
+  "description": "A realistic 3D medieval melee combat training arena built with Three.js, React, and TypeScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
